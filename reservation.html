@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservation | Olive &amp; Ember</title>
+  <meta name="description" content="Request a table for one to ten guests.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Karla:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Olive &amp; Ember</a>
+    <button id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <button id="theme-btn">Dark mode</button>
+    <nav id="nav"><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="reservation.html" aria-current="page">Reservation</a></li><li><a href="location.html">Visit</a></li></ul></nav>
+  </header>
+  <main>
+<h1>Book a table</h1>
+<p>This is a demo form, so no booking is actually sent.</p>
+<form id="booking" novalidate>
+<div class="field"><label for="name">Name</label><input id="name" autocomplete="name"><small id="name-error" class="error"></small></div>
+<div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"><small id="email-error" class="error"></small></div>
+<div class="field"><label for="date">Date</label><input id="date" type="date"><small id="date-error" class="error"></small></div>
+<div class="field"><label for="time">Time (13:00 to 22:00)</label><input id="time" type="time"><small id="time-error" class="error"></small></div>
+<div class="field"><label for="guests">Guests (1 to 10)</label><input id="guests" type="number" min="1" max="10"><small id="guests-error" class="error"></small></div>
+<button class="button">Request table</button>
+<p id="success" role="status"></p>
+</form>
+  </main>
+  <footer>
+    <p>Olive &amp; Ember, a fictional restaurant made for a web workshop.</p>
+    <p>Open Tuesday to Sunday, 13:00 to 23:00.</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

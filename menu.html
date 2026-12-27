@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Olive &amp; Ember</title>
+  <meta name="description" content="Starters, mains, desserts and drinks with prices. Search or filter.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Karla:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Olive &amp; Ember</a>
+    <button id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <button id="theme-btn">Dark mode</button>
+    <nav id="nav"><ul><li><a href="index.html">Home</a></li><li><a href="menu.html" aria-current="page">Menu</a></li><li><a href="about.html">About</a></li><li><a href="reservation.html">Reservation</a></li><li><a href="location.html">Visit</a></li></ul></nav>
+  </header>
+  <main>
+<h1>Menu</h1>
+<label for="search">Search dishes</label>
+<input type="search" id="search" placeholder="Try lemon">
+<label class="check"><input type="checkbox" id="veg"> Vegetarian only</label>
+<div class="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="starters">Starters</button><button class="filter" data-filter="mains">Mains</button><button class="filter" data-filter="desserts">Desserts</button><button class="filter" data-filter="drinks">Drinks</button></div>
+<ul class="dishes">
+<li data-category="starters" data-veg="1"><h2>Hummus</h2><span>90 EGP</span><p>Chickpeas, tahini, lemon. Vegetarian.</p></li>
+<li data-category="starters" data-veg="1"><h2>Smoked aubergine</h2><span>95 EGP</span><p>Garlic, olive oil, parsley. Vegetarian.</p></li>
+<li data-category="starters" data-veg="1"><h2>Grilled halloumi</h2><span>140 EGP</span><p>Honey and thyme. Vegetarian.</p></li>
+<li data-category="mains" data-veg="0"><h2>Charcoal sea bass</h2><span>420 EGP</span><p>Whole fish, herb sauce.</p></li>
+<li data-category="mains" data-veg="0"><h2>Lamb kofta</h2><span>330 EGP</span><p>Tomato, onion, flatbread.</p></li>
+<li data-category="mains" data-veg="1"><h2>Stuffed peppers</h2><span>220 EGP</span><p>Rice, herbs, pine nuts. Vegetarian.</p></li>
+<li data-category="desserts" data-veg="1"><h2>Orange blossom pudding</h2><span>110 EGP</span><p>Pistachios. Vegetarian.</p></li>
+<li data-category="desserts" data-veg="1"><h2>Date cake</h2><span>120 EGP</span><p>Warm, with cream. Vegetarian.</p></li>
+<li data-category="drinks" data-veg="1"><h2>Hibiscus cooler</h2><span>70 EGP</span><p>Iced, lightly sweet. Vegetarian.</p></li>
+<li data-category="drinks" data-veg="1"><h2>Mint lemonade</h2><span>70 EGP</span><p>Fresh every morning. Vegetarian.</p></li>
+</ul>
+<p id="no-results" hidden>No dishes match. Try another word or choose All.</p>
+  </main>
+  <footer>
+    <p>Olive &amp; Ember, a fictional restaurant made for a web workshop.</p>
+    <p>Open Tuesday to Sunday, 13:00 to 23:00.</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
